@@ -6,11 +6,10 @@
 
 ## ✍️ About me
 
-- 🎓 **Education:** 6th-semester Computer Science student at **Ho Chi Minh City University of Technology (HCMUT)**.
+- 🎓 **Education:** 3 Year Computer Science student at **Ho Chi Minh City University of Technology (HCMUT)**.
 - 🚀 **Focus:** Passionate about **Backend Development**, building high-performance APIs, and scalable architectures.
 - 🛠 **Main Tech:** Java (Spring Boot), Next.js, SQL (MySQL, MariaDB), and Redis.
 - 💡 **Interests:** Exploring database optimization (B+ Trees, Indexing) and modern UI/UX design in Figma.
-- 🎵 **Coding Style:** Fueled by coffee and lo-fi beats.
 
 ## 🛠 Technologies and Tools
 
@@ -32,12 +31,6 @@
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
 
 ## 📫 Connect with me
 - **Email:** [nhan.truongthanh123@hcmut.edu.vn](mailto:nhan.truongthanh123@hcmut.edu.vn)
