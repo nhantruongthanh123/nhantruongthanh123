@@ -9,7 +9,6 @@
 - 🎓 **Education:** 3 Year Computer Science student at **Ho Chi Minh City University of Technology (HCMUT)**.
 - 🚀 **Focus:** Passionate about **Backend Development**, building high-performance APIs, and scalable architectures.
 - 🛠 **Main Tech:** Java (Spring Boot), Next.js, SQL (MySQL, MariaDB), and Redis.
-- 💡 **Interests:** Exploring database optimization (B+ Trees, Indexing) and modern UI/UX design in Figma.
 
 ## 🛠 Technologies and Tools
 
